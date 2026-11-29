@@ -122,7 +122,7 @@ export const DashboardPage: React.FC = () => {
               className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-800 border border-emerald-300 hover:bg-emerald-100 transition-colors shadow-sm"
             >
               <Sparkles aria-hidden="true" className="w-3.5 h-3.5 text-emerald-600" />
-              <span>AI Advisory</span>
+              <span>AI Assistant</span>
             </button>
           )}
 
@@ -269,7 +269,7 @@ export const DashboardPage: React.FC = () => {
 
         <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1.5 text-[10px] font-semibold text-emerald-300">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          AI ADVISORY
+          AI Assistant
         </span>
       </div>
 
