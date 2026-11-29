@@ -69,7 +69,7 @@ export const LandingPage: React.FC = () => {
           </div>
 
           <h1 className="text-5xl md:text-6xl font-black text-white tracking-tight leading-tight md:leading-none mb-6">
-            Financial Management with <br className="hidden md:block" />
+            Ai Powered Financial Management with <br className="hidden md:block" />
             <span className="bg-gradient-to-r from-emerald-400 to-teal-300 bg-clip-text text-transparent">
               Mathematical Precision.
             </span>
